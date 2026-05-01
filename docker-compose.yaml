@@ -1,0 +1,9 @@
+services:
+  nextcloud-container:
+    build: ubuntu
+    tty: true
+    volumes:
+      - ./configs/php:/etc/php/8.3/apache2
+      - ./configs/nextcloud:/var/www/html/nextcloud/config
+    ports:
+      - 3005:80
